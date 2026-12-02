@@ -1,16 +1,54 @@
-## Hi there 👋
 
-<!--
-**linolouist1998/linolouist1998** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# 👋 Welcome to My GitHub!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ☁️ System Engineer | SRE & Platform Engineering
+
+Passionate about cloud infrastructure,
+reliability, automation, and Kubernetes.
+
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🔧 System Engineer specializing in cloud operations
+- ☁️ Working with Microsoft Azure and Linux
+- ☸️ Learning Kubernetes and Platform Engineering
+- 📊 Interested in monitoring and observability
+- ⚙️ Exploring infrastructure automation
+
+## 🛠️ Technical Skills
+
+- **Cloud:** Microsoft Azure
+- **Containers:** Kubernetes
+- **Operating Systems:** Linux, Windows
+- **Monitoring:** Grafana, Prometheus, Loki
+- **Automation:** Python, Bash
+- **Version Control:** Git and GitHub
+
+## 🎯 Current Goals
+
+- Strengthen Kubernetes expertise
+- Build real-world SRE projects
+- Improve infrastructure automation
+- Learn Infrastructure as Code
+
+## 🚀 Featured Projects
+
+Coming soon!
+
+---
+
+<div align="center">
+
+**Build. Automate. Monitor. Improve.**
+
+</div>
