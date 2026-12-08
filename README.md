@@ -41,9 +41,24 @@ reliability, automation, and Kubernetes.
 - Improve infrastructure automation
 - Learn Infrastructure as Code
 
+
 ## 🚀 Featured Projects
 
-Coming soon!
+### [News OPS — AI-Powered News Delivery Platform](https://github.com/linolouist1998/News-OPS)
+
+A Kubernetes-based automated news delivery platform that collects RSS news, generates AI-powered summaries using Google Gemini, and delivers personalized email digests through Brevo.
+
+**Engineering Highlights:**
+- Containerized application deployment using Docker and Kubernetes.
+- PostgreSQL StatefulSet with persistent storage.
+- Automated workload scheduling using Jobs and CronJobs.
+- Kubernetes service discovery, health probes and resource management.
+- End-to-end application deployment and troubleshooting.
+
+**Tech Stack:** Kubernetes · Docker · Python · FastAPI · PostgreSQL · Gemini AI · Brevo
+
+[View Project →](https://github.com/linolouist1998/News-OPS)
+
 
 ---
 
